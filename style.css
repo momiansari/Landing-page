@@ -1,0 +1,48 @@
+h1{
+    color:blue;
+    text-align: center;
+}
+nav
+{
+    display:flex;
+     
+}
+@media  (max-width:767) and (min-width:768){
+    nav
+    {
+        flex-direction: column;
+    }
+}
+i{
+    display: block;
+    block-size:25px 15px ;
+}
+img{
+    display: block;
+    max-width: 25%;
+    height:10%;
+}
+i:visited
+{
+    color:rgb(219, 19, 52);
+}
+i:hover
+{
+    border:2px dotted rgb(234, 104, 126);
+}
+li
+{
+    color:rgb(25, 63, 189);
+}
+body{
+    background-color: sandybrown;
+    padding: 2px;
+    margin:4px;
+    background-size: 100%;
+}
+aside
+{
+    color: rgb(136, 136, 60);
+}
+hero
+{ background-color: aqua;}
